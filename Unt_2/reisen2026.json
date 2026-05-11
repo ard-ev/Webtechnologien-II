@@ -1,0 +1,6 @@
+{
+    "kennzeichen": "SG-12345",
+    "fahrer": "Ren",
+    "mitfahrer": ["Su", "Stef", "Tho"]
+
+}
